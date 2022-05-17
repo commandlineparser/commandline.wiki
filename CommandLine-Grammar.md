@@ -30,7 +30,7 @@ $ myapp -abcdef my.file   # note: that f is the last option
 This is not allowed?
 
 ```sh
-$ myapp -fv my.file # f is scalr option and should be the last, i.e -vf myfile.txt
+$ myapp -fv my.file # f is scaler option and should be the last, i.e -vf myfile.txt
 ```
 
 ### LongName
@@ -83,13 +83,13 @@ Nullable bool
 ```cs
 //set default =true 
 [Option(Default = (bool)true)]
-public bool? Vsible { get; set; }
+public bool? Visible { get; set; }
 ```
 Commandline arguments:
 ```
-$ myapp --visible false   # Vsible =false
-$ myapp --visible true   # Vsible =true
-$ myapp    # drop --visible from commandline => Vsible =true (default value)
+$ myapp --visible false   # Visible =false
+$ myapp --visible true   # Visible =true
+$ myapp    # drop --visible from commandline => Visible =true (default value)
 ```
 ### Scalar option
 - Scalar options require one and only one argument value.
