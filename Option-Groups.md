@@ -5,7 +5,7 @@ You can define more than one option group.
 
 > NOTE: Required rules are ignored if an option belongs to an option group. If an options is marked as `Required`, it will not be treated as required and the `Required` label will not appear in help text.
 
-Group options in different option groip by defining the options class as follows:
+Group options in different option group by defining the options class as follows:
 
 ``` csharp
 class AppendToFileNameOptions
